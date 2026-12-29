@@ -3,77 +3,207 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="How AI Scan 3D handles local LiDAR scans, exports, reminders, web hosting and optional support email.">
-  <title>AI Scan 3D — Privacy policy</title>
+  <meta name="description" content="AI Scan 3D v1.0.6 privacy policy in English, Spanish, French, Portuguese (Brazil), Japanese and Simplified Chinese: on-device LiDAR, guided photo capture, RoomPlan, CAD references, exports, local reminders and optional support email.">
+  <meta name="theme-color" content="#101010">
+  <title>AI Scan 3D — Privacy Policy</title>
   <link rel="canonical" href="https://mitre88.github.io/app-support-pages/aiscan3d/privacy/">
   <link rel="stylesheet" href="../../style.css">
   <style>
     :root { color-scheme: dark; --paper: #101010; --ink: #f7f5f1; --muted: #b9b6b1; --accent: #ffa25a; --line: #393530; }
     body { overflow-wrap: anywhere; }
-    a { text-underline-offset: .2em; }
+    a { text-underline-offset: .2em; touch-action: manipulation; }
+    a:hover { text-decoration-thickness: 2px; }
     a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; border-radius: 2px; }
+    h1, h2, h3 { text-wrap: balance; }
+    h2, section[id] { scroll-margin-top: 24px; }
+    h2 { margin-top: 0; font-size: 30px; }
+    h3 { margin: 28px 0 8px; font-size: 20px; line-height: 1.3; }
+    nav { margin: 22px 0 28px; }
+    nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 2px; }
     .summary { padding: 18px 20px; border-left: 3px solid var(--accent); background: #211b16; }
-    nav a { padding: 6px 0; }
+    .locale { padding-top: 34px; margin-top: 34px; }
+    .locale:target h2 { color: var(--accent); }
+    .language { margin: 0 0 6px; font-size: 14px; font-weight: 700; color: var(--muted); }
+    .skip-link { position: absolute; left: 20px; top: -100px; padding: 10px 14px; background: var(--paper); z-index: 1; }
+    .skip-link:focus { top: 12px; }
     @media (max-width: 480px) { main { padding-top: 42px; } h1 { font-size: 44px; } }
-    @media print { :root { color-scheme: light; --paper: #fff; --ink: #000; --muted: #333; --accent: #843600; --line: #aaa; } .summary { background: transparent; } main { width: 100%; padding: 0; } }
+    @media print { :root { color-scheme: light; --paper: #fff; --ink: #000; --muted: #333; --accent: #843600; --line: #aaa; } .summary { background: transparent; } main { width: 100%; padding: 0; } .skip-link, nav { display: none; } }
   </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <main id="main">
   <header>
-    <p class="eyebrow">AI Scan 3D · LiDAR scanning</p>
-    <h1>Privacy policy</h1>
-    <p class="updated">Last updated: <time datetime="2026-10-05">October 5, 2026</time></p>
-    <nav aria-label="AI Scan 3D pages">
+    <p class="eyebrow"><span translate="no">AI Scan 3D</span> · LiDAR &amp; 3D Capture</p>
+    <h1>Privacy Policy</h1>
+    <nav aria-label="Language / Idioma / Langue / 言語 / 语言">
+      <a href="#en" lang="en" hreflang="en">English</a>
+      <a href="#es" lang="es" hreflang="es">Español</a>
+      <a href="#fr" lang="fr" hreflang="fr">Français</a>
+      <a href="#pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="#ja" lang="ja" hreflang="ja">日本語</a>
+      <a href="#zh-Hans" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+    </nav>
+    <nav aria-label="AI Scan 3D links">
       <a href="../support/">Support</a>
+      <a href="https://voxelscan-landing.vercel.app/">Product Guide</a>
       <a href="https://apps.apple.com/app/id6762030292">View on the App Store</a>
     </nav>
   </header>
-  <p class="summary">Your scans are processed and stored on your device. AI Scan 3D does not upload scans to the developer or to a remote AI service. You choose whether to share an exported file.</p>
-  <p>This policy describes AI Scan 3D for iPhone and iPad, including version 1.0.4, developed by Alejandro Hernandez Mitre / NEXTECH.IA.</p>
 
-  <section aria-labelledby="capture">
-    <h2 id="capture">Camera and LiDAR</h2>
-    <p>The app uses camera images, LiDAR depth and device-tracking information to reconstruct nearby objects and spaces. Camera images can also supply color information for the scan when texture capture is enabled. This processing happens on the device.</p>
-    <p>Camera access is needed for scanning. You can change this permission in the device’s Settings app. Denying access prevents new camera-based scans.</p>
+  <section class="locale" id="en" lang="en" aria-labelledby="title-en">
+    <p class="language">English</p>
+    <h2 id="title-en">Privacy Policy</h2>
+    <p class="updated">Last updated: <time datetime="2026-12-28">December 28, 2026</time></p>
+    <p class="summary">Your scans, photos, room layouts and measurements are processed and stored on your device. <span translate="no">AI Scan 3D</span> does not upload scans to the developer or to any remote AI service. You choose whether to share an exported file.</p>
+    <p>This policy describes <span translate="no">AI Scan 3D</span> for iPhone and iPad, including version 1.0.6, developed by Alejandro Hernandez Mitre / <span translate="no">NEXTECH.IA</span>.</p>
+
+    <h3>Camera, LiDAR, Guided Photos and Room Recognition</h3>
+    <p>The app uses camera images, LiDAR depth, ARKit device tracking, on-device guided photo reconstruction (Apple Object Capture) and on-device room recognition (Apple RoomPlan) to reconstruct nearby objects and interior spaces. When texture capture or photo reconstruction is used, camera images supply surface color and texture on your device.</p>
+    <p>Camera access is required for scanning and can be changed anytime in your device’s Settings app. Denying camera permission prevents new captures while leaving existing saved scans accessible. The app does not record audio; if iOS mentions microphone capability through ARKit, no audio is captured or stored.</p>
+
+    <h3>Information Stored on Your Device</h3>
+    <p>The app stores 3D scan files, geometry and vertex-color sidecars, temporary working images during guided photo reconstruction, room dimension summaries and library details (such as scan names and dates) inside its local app storage. Preferences—including scan resolution, mesh simplification, texture capture, interface language, onboarding state and reminder settings—are saved locally using system preferences (<span translate="no">UserDefaults</span>). The app reads local file timestamps only to organize your library and reads system uptime solely as a local elapsed-time watchdog while encoding preview videos.</p>
+    <p>Deleting a scan in the app removes its library entry and associated local scan files. Deleting the app removes its local storage. Copies you already exported or shared to Files, Photos, third-party apps or other recipients remain managed in those destinations, and device or iCloud backups follow your Apple backup settings.</p>
+
+    <h3>Exporting and Sharing</h3>
+    <p>Exporting prepares files locally on your device—including <span translate="no">STL</span> (in millimetres), <span translate="no">OBJ</span>, <span translate="no">PLY</span>, <span translate="no">USDZ</span>, isolated-object or full-scan meshes, <span translate="no">CAD JSON</span> reference profiles and rotating <span translate="no">MP4</span> preview videos. When you open the iOS share sheet, you choose the destination or recipient. The app never sends a copy to the developer.</p>
+
+    <h3>Optional Local Reminders</h3>
+    <p>If you allow notifications, the app can schedule optional daily local reminders (7:00 AM and 7:00 PM) on your device. No developer push server is used. You can turn off Daily Reminders in the app’s Settings or manage notifications in iOS Settings.</p>
+
+    <h3>No Accounts, Analytics, Tracking or Subscriptions</h3>
+    <p><span translate="no">AI Scan 3D</span> has no account login, developer-operated cloud sync, advertising SDK, analytics SDK or cross-app tracking. Version 1.0.6 includes no in-app purchases or subscriptions. App Store downloads are processed by Apple under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
+
+    <h3>Web Hosting and Support Correspondence</h3>
+    <p>These privacy and support pages are hosted statically on GitHub Pages, separately from the app. GitHub may log visitor IP addresses for security under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. These pages add no scripts, forms, cookies or analytics code.</p>
+    <p>Selecting an email link opens your mail app without sending anything automatically. If you contact <a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20privacy">bedr10_capacitacion@hotmail.com</a>, your email address, message and any voluntary attachments are used solely to answer your request. You do not need to attach a scan for initial support, and you can request access, correction or deletion of correspondence at the same address.</p>
+    <p><a href="../support/#en" hreflang="en">AI Scan 3D Support</a></p>
   </section>
 
-  <section aria-labelledby="storage">
-    <h2 id="storage">Information stored on your device</h2>
-    <p>The app stores scan files, associated color data and scan-library details, such as names and capture dates, in its local app storage. Scan settings, language and reminder preferences are also saved locally. CAD analysis and exported 3D files or preview videos are generated on the device.</p>
-    <p>Delete a scan in the app to remove its library record and associated scan files. Deleting the app removes its local app storage. Exported or shared copies in Files, Photos, another app or another person’s possession are separate and must be managed there. Device backups may contain app data according to your Apple or computer backup settings.</p>
+  <section class="locale" id="es" lang="es" aria-labelledby="title-es">
+    <p class="language">Español</p>
+    <h2 id="title-es">Política de privacidad</h2>
+    <p class="updated">Última actualización: <time datetime="2026-12-28">28 de diciembre de 2026</time></p>
+    <p class="summary">Tus escaneos, fotografías, planos de habitación y medidas se procesan y guardan en tu dispositivo. <span translate="no">AI Scan 3D</span> no sube tus escaneos al desarrollador ni a ningún servicio remoto de IA. Tú decides si compartes un archivo exportado.</p>
+    <p>Esta política describe <span translate="no">AI Scan 3D</span> para iPhone y iPad, incluida la versión 1.0.6, desarrollada por Alejandro Hernandez Mitre / <span translate="no">NEXTECH.IA</span>.</p>
+
+    <h3>Cámara, LiDAR, captura guiada por fotos y habitaciones</h3>
+    <p>La app utiliza imágenes de cámara, profundidad LiDAR, seguimiento espacial de ARKit, reconstrucción fotográfica guiada en el dispositivo (Object Capture de Apple) y reconocimiento de habitaciones en el dispositivo (RoomPlan de Apple) para reconstruir objetos y espacios cercanos. Cuando usas captura de textura o reconstrucción por fotos, las imágenes aportan color y materiales localmente.</p>
+    <p>El permiso de cámara es necesario para escanear y puedes cambiarlo en cualquier momento desde Ajustes de iOS o iPadOS. Si lo desactivas, no podrás iniciar capturas nuevas, pero conservarás tus escaneos guardados. La app no graba audio ni utiliza el micrófono.</p>
+
+    <h3>Información guardada en tu dispositivo</h3>
+    <p>La app almacena localmente los modelos 3D, archivos auxiliares de geometría y color, imágenes temporales de trabajo durante la reconstrucción guiada, resúmenes de habitaciones y metadatos de tu biblioteca (nombres y fechas). Tus preferencias —resolución, simplificación de malla, textura, idioma, pantalla de bienvenida y recordatorios— se guardan localmente en <span translate="no">UserDefaults</span>. La app consulta fechas de archivo únicamente para ordenar tu biblioteca local y el tiempo de actividad del sistema exclusivamente como control local de espera al codificar videos giratorios.</p>
+    <p>Al eliminar un escaneo en la app se borran su registro y archivos locales asociados; al desinstalar la app se elimina su almacenamiento local. Las copias que hayas exportado a Archivos, Fotos u otras apps se administran por separado, y los respaldos del dispositivo dependen de tu configuración de Apple.</p>
+
+    <h3>Exportación y uso compartido</h3>
+    <p>La exportación genera los archivos en tu dispositivo —incluidos <span translate="no">STL</span> (en milímetros), <span translate="no">OBJ</span>, <span translate="no">PLY</span>, <span translate="no">USDZ</span>, mallas del objeto aislado o del escaneo completo, perfiles de referencia <span translate="no">CAD JSON</span> y videos <span translate="no">MP4</span> giratorios—. Al abrir la hoja de compartir del sistema, tú eliges el destino; la app no envía copias al desarrollador.</p>
+
+    <h3>Recordatorios locales opcionales</h3>
+    <p>Si autorizas las notificaciones, la app puede programar recordatorios diarios locales (7:00 y 19:00) en tu dispositivo, sin servidores push externos. Puedes desactivarlos en Ajustes de la app o en Ajustes del dispositivo.</p>
+
+    <h3>Sin cuentas, analítica, rastreo ni suscripciones</h3>
+    <p><span translate="no">AI Scan 3D</span> no tiene cuentas de usuario, sincronización en la nube propia, SDK de publicidad ni analítica, ni rastreo entre apps o sitios web. La versión 1.0.6 no incluye compras dentro de la app ni suscripciones. Las descargas desde App Store las gestiona Apple bajo la <a href="https://www.apple.com/legal/privacy/">política de privacidad de Apple</a>.</p>
+
+    <h3>Alojamiento web y contacto de soporte</h3>
+    <p>Estas páginas de privacidad y soporte se alojan de forma estática en GitHub Pages, independientes de la app. GitHub puede registrar direcciones IP por seguridad conforme a su <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad</a>. Estas páginas no añaden scripts, formularios, cookies ni analítica.</p>
+    <p>Al pulsar el enlace de correo se abre tu aplicación de correo sin enviar nada automáticamente. Si escribes a <a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20privacidad">bedr10_capacitacion@hotmail.com</a>, usamos tu dirección, mensaje y adjuntos voluntarios únicamente para atender tu consulta. No necesitas adjuntar un escaneo y puedes solicitar acceso, corrección o eliminación de tu correspondencia en el mismo correo.</p>
+    <p><a href="../support/#es" hreflang="es">Soporte de AI Scan 3D</a></p>
   </section>
 
-  <section aria-labelledby="sharing">
-    <h2 id="sharing">Exporting and sharing</h2>
-    <p>Exporting prepares a file locally. When you use the system share sheet, you choose the destination or recipient. A selected service may upload or store the file under its own privacy practices. The app does not send a copy to the developer as part of sharing.</p>
+  <section class="locale" id="fr" lang="fr" aria-labelledby="title-fr">
+    <p class="language">Français</p>
+    <h2 id="title-fr">Politique de confidentialité</h2>
+    <p class="updated">Dernière mise à jour : <time datetime="2026-12-28">28 décembre 2026</time></p>
+    <p class="summary">Vos scans, photos, plans de pièce et mesures sont traités et conservés sur votre appareil. <span translate="no">AI Scan 3D</span> n’envoie aucun scan au développeur ni à un service d’IA distant. Vous seul choisissez de partager un fichier exporté.</p>
+    <p>Cette politique décrit <span translate="no">AI Scan 3D</span> pour iPhone et iPad, y compris la version 1.0.6, développée par Alejandro Hernandez Mitre / <span translate="no">NEXTECH.IA</span>.</p>
+
+    <h3>Caméra, LiDAR, capture photo guidée et pièces</h3>
+    <p>L’application utilise les images de la caméra, la profondeur LiDAR, le suivi ARKit, la reconstruction photo guidée sur l’appareil (Apple Object Capture) et la reconnaissance de pièces sur l’appareil (Apple RoomPlan) pour reconstruire des objets et des espaces. Tout le traitement s’effectue localement. L’accès à la caméra peut être modifié à tout moment dans les Réglages iOS ou iPadOS. Aucun son n’est enregistré.</p>
+
+    <h3>Données stockées sur votre appareil</h3>
+    <p>Les modèles 3D, données géométriques et couleurs associées, photos temporaires de reconstruction, résumés de pièces, métadonnées de bibliothèque et préférences locales (<span translate="no">UserDefaults</span> : résolution, simplification, textures, langue, accueil et rappels) restent dans le stockage local de l’app. Les horodatages de fichiers servent uniquement à gérer votre bibliothèque et le temps de fonctionnement système sert uniquement de contrôle local de délai lors de l’export vidéo.</p>
+    <p>La suppression d’un scan dans l’app efface ses fichiers locaux ; la suppression de l’app efface son stockage local. Les copies déjà exportées ailleurs restent gérées dans leurs destinations respectives.</p>
+
+    <h3>Exportation et partage</h3>
+    <p>Les exports (<span translate="no">STL</span> en millimètres, <span translate="no">OBJ</span>, <span translate="no">PLY</span>, <span translate="no">USDZ</span>, objet isolé ou scan complet, profil <span translate="no">CAD JSON</span> et vidéo <span translate="no">MP4</span> rotative) sont générés sur l’appareil. La feuille de partage du système vous laisse choisir le destinataire sans copie envoyée au développeur.</p>
+
+    <h3>Rappels locaux, absence de compte et de suivi</h3>
+    <p>Les rappels quotidiens facultatifs (7 h 00 et 19 h 00) utilisent uniquement des notifications locales. <span translate="no">AI Scan 3D</span> ne comporte ni compte, ni synchronisation cloud propriétaire, ni SDK publicitaire ou analytique, ni suivi inter-applications, ni achat intégré ou abonnement dans la version 1.0.6.</p>
+
+    <h3>Hébergement web et correspondance</h3>
+    <p>Ces pages statiques sont hébergées sur GitHub Pages (sans scripts, formulaires, cookies ni outils d’analyse ; GitHub traite les journaux techniques selon sa <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité</a>). Si vous écrivez à <a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20confidentialite">bedr10_capacitacion@hotmail.com</a>, vos messages servent uniquement à vous répondre et vous pouvez en demander la suppression à la même adresse.</p>
+    <p><a href="../support/#fr" hreflang="fr">Assistance AI Scan 3D</a></p>
   </section>
 
-  <section aria-labelledby="reminders">
-    <h2 id="reminders">Optional reminders</h2>
-    <p>If you allow notifications, the app can schedule local scanning reminders. These are scheduled on the device and do not use a developer-operated push service. You can turn off Daily Reminders in the app’s Settings or change notification permissions in the device’s Settings app.</p>
+  <section class="locale" id="pt-BR" lang="pt-BR" aria-labelledby="title-pt-BR">
+    <p class="language">Português (Brasil)</p>
+    <h2 id="title-pt-BR">Política de privacidade</h2>
+    <p class="updated">Última atualização: <time datetime="2026-12-28">28 de dezembro de 2026</time></p>
+    <p class="summary">Seus escaneamentos, fotos, plantas de ambientes e medidas são processados e armazenados no seu dispositivo. O <span translate="no">AI Scan 3D</span> não envia escaneamentos ao desenvolvedor nem a serviços remotos de IA. Você escolhe quando compartilhar um arquivo exportado.</p>
+    <p>Esta política descreve o <span translate="no">AI Scan 3D</span> para iPhone e iPad, incluindo a versão 1.0.6, desenvolvido por Alejandro Hernandez Mitre / <span translate="no">NEXTECH.IA</span>.</p>
+
+    <h3>Câmera, LiDAR, captura guiada por fotos e ambientes</h3>
+    <p>O app usa imagens da câmera, profundidade LiDAR, rastreamento ARKit, reconstrução guiada por fotos no dispositivo (Apple Object Capture) e reconhecimento de ambientes no dispositivo (Apple RoomPlan) para reconstruir objetos e espaços próximos. Todo o processamento ocorre localmente. Você pode alterar a permissão da câmera nos Ajustes do iOS ou iPadOS. Nenhum áudio é gravado.</p>
+
+    <h3>Informações armazenadas no dispositivo</h3>
+    <p>Arquivos 3D, dados auxiliares de geometria e cor, imagens temporárias de reconstrução, medidas de ambientes, nomes, datas e preferências locais (<span translate="no">UserDefaults</span>: resolução, simplificação, textura, idioma, introdução e lembretes) permanecem no armazenamento local do app. As datas de arquivo organizam a biblioteca local e o tempo de atividade do sistema é lido apenas para monitorar o tempo limite durante a codificação de vídeo local.</p>
+    <p>Excluir um escaneamento remove seus arquivos locais; desinstalar o app remove o armazenamento local. Cópias já exportadas para Arquivos, Fotos ou outros apps são gerenciadas separadamente.</p>
+
+    <h3>Exportação, lembretes locais e ausência de rastreamento</h3>
+    <p>As exportações (<span translate="no">STL</span> em milímetros, <span translate="no">OBJ</span>, <span translate="no">PLY</span>, <span translate="no">USDZ</span>, objeto isolado ou cena completa, perfil <span translate="no">CAD JSON</span> e vídeo <span translate="no">MP4</span> giratório) são criadas localmente e compartilhadas apenas pelo menu do sistema quando você escolhe um destino. Lembretes diários opcionais (7h e 19h) usam notificações locais. A versão 1.0.6 não possui conta, nuvem própria, SDKs de anúncios ou análise, rastreamento nem compras internas ou assinaturas.</p>
+
+    <h3>Hospedagem web e contato</h3>
+    <p>Estas páginas estáticas são hospedadas no GitHub Pages (sem scripts, formulários, cookies ou análise; o GitHub registra dados técnicos de segurança conforme sua <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">política de privacidade</a>). Ao entrar em contato com <a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20privacidade">bedr10_capacitacion@hotmail.com</a>, usamos sua mensagem apenas para responder e você pode solicitar acesso, correção ou exclusão pelo mesmo endereço.</p>
+    <p><a href="../support/#pt-BR" hreflang="pt-BR">Suporte do AI Scan 3D</a></p>
   </section>
 
-  <section aria-labelledby="collection">
-    <h2 id="collection">Accounts, analytics and payments</h2>
-    <p>AI Scan 3D has no app account, developer-operated cloud sync, advertising SDK or analytics SDK. The app does not transmit scanning activity to the developer and does not track you across other companies’ apps or websites. There are no in-app purchases or subscriptions in this version. App Store downloads and any App Store purchase are handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
+  <section class="locale" id="ja" lang="ja" aria-labelledby="title-ja">
+    <p class="language">日本語</p>
+    <h2 id="title-ja">プライバシーポリシー</h2>
+    <p class="updated">最終更新日：<time datetime="2026-12-28">2026年12月28日</time></p>
+    <p class="summary">スキャンデータ、写真、部屋の構造、計測値はすべてお使いのデバイス上で処理・保存されます。<span translate="no">AI Scan 3D</span> がスキャンを開発者や外部のAIサービスへ送信することはありません。書き出したファイルを共有するかどうかはご自身で選択できます。</p>
+    <p>本ポリシーは、Alejandro Hernandez Mitre / <span translate="no">NEXTECH.IA</span> が開発する iPhone・iPad 向け <span translate="no">AI Scan 3D</span>（バージョン 1.0.6 を含む）に適用されます。</p>
+
+    <h3>カメラ、LiDAR、ガイド付き写真撮影、部屋認識</h3>
+    <p>本アプリはカメラ画像、LiDAR深度、ARKitトラッキング、デバイス上の写真再構成（Apple Object Capture）および部屋認識（Apple RoomPlan）を使用して周囲の物体や空間を3D再構成します。処理はすべて端末内で完結します。カメラ権限は iOS / iPadOS の「設定」からいつでも変更できます。音声の録音は行いません。</p>
+
+    <h3>デバイスに保存される情報</h3>
+    <p>3Dモデル、形状・頂点カラーの補助ファイル、再構成中の一時画像、部屋の寸法概要、ライブラリ情報（名前・日時）、および設定（解像度、メッシュ簡略化、テクスチャ、言語、初回案内、リマインダー設定などの <span translate="no">UserDefaults</span>）はアプリのローカル領域に保存されます。ファイルのタイムスタンプはライブラリ整理のためだけに参照し、システム稼働時間は回転プレビュー動画の書き出し時のタイムアウト監視にのみローカルで使用します。アプリ内でスキャンを削除すると関連ファイルが消去され、アプリを削除するとローカルデータが消去されます。</p>
+
+    <h3>書き出し・ローカル通知・追跡なし</h3>
+    <p><span translate="no">STL</span>（ミリメートル単位）、<span translate="no">OBJ</span>、<span translate="no">PLY</span>、<span translate="no">USDZ</span>（対象物のみ／スキャン全体）、<span translate="no">CAD JSON</span> プロファイル、回転 <span translate="no">MP4</span> 動画はすべて端末内で生成され、OSの共有シートで選択した宛先にのみ渡されます。任意の毎日リマインダー（7:00・19:00）はローカル通知のみを使用します。アカウント登録、独自クラウド同期、広告・解析SDK、トラッキング、アプリ内課金やサブスクリプション（v1.0.6）はありません。</p>
+
+    <h3>本ウェブページとお問い合わせ</h3>
+    <p>本ページは GitHub Pages 上で静的に公開されており、スクリプト、フォーム、Cookie、解析コードを含みません（GitHubによるセキュリティログの扱いは <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub プライバシーステートメント</a> に従います）。<a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20privacy">bedr10_capacitacion@hotmail.com</a> へ送信されたメールはお問い合わせ対応にのみ使用し、同じ宛先から削除等をご依頼いただけます。</p>
+    <p><a href="../support/#ja" hreflang="ja">AI Scan 3D サポート</a></p>
   </section>
 
-  <section aria-labelledby="website">
-    <h2 id="website">These web pages</h2>
-    <p>These privacy and support pages are hosted separately from the app on GitHub Pages. GitHub records visitors’ IP addresses for security, as explained in its <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">Pages data-collection notice</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. These pages add no scripts, forms, cookies or analytics code. Links to external websites are handled by your browser and the destination service.</p>
+  <section class="locale" id="zh-Hans" lang="zh-Hans" aria-labelledby="title-zh-Hans">
+    <p class="language">简体中文</p>
+    <h2 id="title-zh-Hans">隐私政策</h2>
+    <p class="updated">最后更新：<time datetime="2026-12-28">2026年12月28日</time></p>
+    <p class="summary">你的扫描模型、照片、房间结构与尺寸测量均在设备本地处理和存储。<span translate="no">AI Scan 3D</span> 不会将扫描数据上传给开发者或任何远程 AI 服务。是否分享导出的文件完全由你决定。</p>
+    <p>本政策适用于 Alejandro Hernandez Mitre / <span translate="no">NEXTECH.IA</span> 开发的 iPhone 与 iPad 版 <span translate="no">AI Scan 3D</span>（含 1.0.6 版本）。</p>
+
+    <h3>相机、LiDAR、引导式照片重建与房间识别</h3>
+    <p>本应用使用相机图像、LiDAR 深度、ARKit 空间跟踪、设备端引导式照片三维重建（Apple Object Capture）以及设备端房间识别（Apple RoomPlan）来重建附近的物体与室内空间。所有处理均在本地完成。你可随时在 iOS / iPadOS“设置”中更改相机权限。应用不会录制任何音频。</p>
+
+    <h3>存储在设备上的信息</h3>
+    <p>三维模型文件、几何与顶点颜色附属文件、照片重建期间的临时工作图像、房间尺寸摘要、扫描库记录（名称与日期）以及本地偏好设置（通过 <span translate="no">UserDefaults</span> 保存的分辨率、网格简化、纹理开关、界面语言、引导状态与提醒开关）均保存在应用的本地存储中。读取文件时间戳仅用于管理本地扫描库；读取系统运行时间仅用于在编码旋转预览视频时进行本地超时检测。在应用内删除扫描会移除本地文件，卸载应用会清除其本地存储；已导出到“文件”、“照片”或其他应用的副本需在相应位置单独管理。</p>
+
+    <h3>本地导出、提醒与零追踪</h3>
+    <p><span translate="no">STL</span>（毫米单位）、<span translate="no">OBJ</span>、<span translate="no">PLY</span>、<span translate="no">USDZ</span>（单独物体或完整扫描）、<span translate="no">CAD JSON</span> 参考配置及旋转 <span translate="no">MP4</span> 视频均在设备端生成，仅在你通过系统分享面板选择目标时才会发送，开发者不会收到副本。可选每日提醒（7:00 与 19:00）仅使用本地通知。1.0.6 版本无账户登录、无开发者云同步、无广告或分析 SDK、无跨应用跟踪，也无应用内购买或订阅。</p>
+
+    <h3>网页托管与支持联系</h3>
+    <p>本隐私与支持页面静态托管于 GitHub Pages，不包含任何脚本、表单、Cookie 或分析代码（GitHub 根据其<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">隐私声明</a>处理基础安全访问日志）。如你发送邮件至 <a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20privacy">bedr10_capacitacion@hotmail.com</a>，相关信息仅用于回复你的请求，你也可通过同一邮箱要求查阅、更正或删除往来邮件。</p>
+    <p><a href="../support/#zh-Hans" hreflang="zh-Hans">AI Scan 3D 技术支持</a></p>
   </section>
 
-  <section aria-labelledby="contact">
-    <h2 id="contact">Support correspondence and privacy requests</h2>
-    <p>Choosing an email link opens your email app; it does not send a message automatically. If you contact <a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20privacy">bedr10_capacitacion@hotmail.com</a>, the developer receives your email address, message and any attachments you choose to send and uses them to address your request. A scan is not required for an initial support request.</p>
-    <p>Support messages can remain in the developer’s mailbox and email providers’ storage after a reply. This policy does not promise a fixed automatic deletion period. Use the same address to request access, correction or deletion of support correspondence and identify the relevant message. Providers may retain delivery records or backups under their own policies.</p>
-    <p>If the app’s data practices change, this policy will be updated with a new date.</p>
-  </section>
   <footer>
-    <p>AI Scan 3D · Alejandro Hernandez Mitre / NEXTECH.IA</p>
+    <p><span translate="no">AI Scan 3D</span> · v1.0.6 · Alejandro Hernandez Mitre / <span translate="no">NEXTECH.IA</span></p>
     <p><a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20privacy">bedr10_capacitacion@hotmail.com</a></p>
-    <p><a href="../support/">AI Scan 3D support</a> · <a href="https://mitre88.github.io/app-support-pages/">All app support pages</a></p>
+    <p><a href="../support/">AI Scan 3D Support</a> · <a href="https://voxelscan-landing.vercel.app/">Product Guide</a> · <a href="https://mitre88.github.io/app-support-pages/">All app support pages</a></p>
   </footer>
 </main>
 </body>

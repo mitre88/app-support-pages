@@ -3,78 +3,136 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AI Scan 3D support for LiDAR compatibility, camera permission, saved scans, CAD references and exports.">
+  <meta name="description" content="AI Scan 3D v1.0.6 support in English, Spanish, French, Portuguese (Brazil), Japanese and Simplified Chinese: LiDAR compatibility, guided photo capture, RoomPlan, CAD references and millimetre STL exports.">
+  <meta name="theme-color" content="#101010">
   <title>AI Scan 3D — Support</title>
   <link rel="canonical" href="https://mitre88.github.io/app-support-pages/aiscan3d/support/">
   <link rel="stylesheet" href="../../style.css">
   <style>
     :root { color-scheme: dark; --paper: #101010; --ink: #f7f5f1; --muted: #b9b6b1; --accent: #ffa25a; --line: #393530; }
     body { overflow-wrap: anywhere; }
-    a { text-underline-offset: .2em; }
+    a { text-underline-offset: .2em; touch-action: manipulation; }
+    a:hover { text-decoration-thickness: 2px; }
     a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; border-radius: 2px; }
+    h1, h2, h3 { text-wrap: balance; }
+    h2, section[id] { scroll-margin-top: 24px; }
+    h2 { margin-top: 0; font-size: 30px; }
+    h3 { margin: 28px 0 8px; font-size: 20px; line-height: 1.3; }
+    nav { margin: 22px 0 28px; }
+    nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 2px; }
     .summary { padding: 18px 20px; border-left: 3px solid var(--accent); background: #211b16; }
-    nav a { padding: 6px 0; }
+    .locale { padding-top: 34px; margin-top: 34px; }
+    .locale:target h2 { color: var(--accent); }
+    .language { margin: 0 0 6px; font-size: 14px; font-weight: 700; color: var(--muted); }
+    .skip-link { position: absolute; left: 20px; top: -100px; padding: 10px 14px; background: var(--paper); z-index: 1; }
+    .skip-link:focus { top: 12px; }
     @media (max-width: 480px) { main { padding-top: 42px; } h1 { font-size: 44px; } }
-    @media print { :root { color-scheme: light; --paper: #fff; --ink: #000; --muted: #333; --accent: #843600; --line: #aaa; } .summary { background: transparent; } main { width: 100%; padding: 0; } }
+    @media print { :root { color-scheme: light; --paper: #fff; --ink: #000; --muted: #333; --accent: #843600; --line: #aaa; } .summary { background: transparent; } main { width: 100%; padding: 0; } .skip-link, nav { display: none; } }
   </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <main id="main">
   <header>
-    <p class="eyebrow">AI Scan 3D · LiDAR scanning</p>
+    <p class="eyebrow"><span translate="no">AI Scan 3D</span> · LiDAR &amp; 3D Capture</p>
     <h1>Support</h1>
-    <p class="updated">Last updated: <time datetime="2026-10-05">October 5, 2026</time></p>
-    <nav aria-label="AI Scan 3D pages">
-      <a href="../privacy/">Privacy policy</a>
+    <nav aria-label="Language / Idioma / Langue / 言語 / 语言">
+      <a href="#en" lang="en" hreflang="en">English</a>
+      <a href="#es" lang="es" hreflang="es">Español</a>
+      <a href="#fr" lang="fr" hreflang="fr">Français</a>
+      <a href="#pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="#ja" lang="ja" hreflang="ja">日本語</a>
+      <a href="#zh-Hans" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+    </nav>
+    <nav aria-label="AI Scan 3D links">
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="https://voxelscan-landing.vercel.app/">Product Guide</a>
       <a href="https://apps.apple.com/app/id6762030292">View on the App Store</a>
     </nav>
   </header>
-  <p class="summary">Help with LiDAR capture, saved scans and exports. For support, email <a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20support">bedr10_capacitacion@hotmail.com</a>.</p>
-  <p>Include your device model, iOS or iPadOS version, AI Scan 3D version and a short description of what happened. An error message or the steps that led to it are useful. You do not need to attach a scan to start a support request.</p>
 
-  <section aria-labelledby="devices">
-    <h2 id="devices">Compatible devices</h2>
-    <p>The app requires iOS or iPadOS 17 or later. Live scanning also requires a LiDAR Scanner and ARKit scene-reconstruction support.</p>
-    <ul>
-      <li>iPhone 12 Pro, iPhone 12 Pro Max and later iPhone Pro or Pro Max models equipped with LiDAR.</li>
-      <li>iPad Pro 11-inch (2nd generation, 2020) or later LiDAR-equipped models; iPad Pro 12.9-inch (4th generation, 2020) or later LiDAR-equipped models; and LiDAR-equipped iPad Pro 13-inch models.</li>
-    </ul>
-    <p>A newer device is not automatically compatible: standard iPhone, iPad, iPad Air and iPad mini models without LiDAR cannot perform live scans. The app checks the device’s capability and shows “LiDAR Not Available” when scanning is unsupported. Confirm the LiDAR specification for your exact model on <a href="https://www.apple.com/iphone/compare/">Apple’s iPhone comparison</a> or <a href="https://www.apple.com/ipad/compare/">iPad comparison</a>.</p>
+  <section class="locale" id="en" lang="en" aria-labelledby="title-en">
+    <p class="language">English</p>
+    <h2 id="title-en">Support · v1.0.6</h2>
+    <p class="updated">Last updated: <time datetime="2026-12-28">December 28, 2026</time></p>
+    <p class="summary">Help with LiDAR scanning, guided photo capture, RoomPlan measurements, CAD references and 3D exports. Email <a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20support">bedr10_capacitacion@hotmail.com</a>.</p>
+    <p>Please include your iPhone or iPad model, iOS/iPadOS version, <span translate="no">AI Scan 3D</span> version (for example, 1.0.6) and what happened. You do not need to attach a scan to ask for help.</p>
+
+    <h3>Compatible Devices</h3>
+    <p>Requires iOS or iPadOS 17 or later. Live LiDAR mesh capture, guided Object Capture and RoomPlan require a LiDAR-equipped iPhone Pro/Pro Max (iPhone 12 Pro and newer) or LiDAR-equipped iPad Pro (11-inch 2nd gen+, 12.9-inch 4th gen+, or 13-inch M4+). Devices without LiDAR can still browse saved scans, inspect 3D models (including across cover and inner displays) and export existing items.</p>
+
+    <h3>Capture Modes and CAD Reference Accuracy</h3>
+    <p>Version 1.0.6 offers LiDAR Object scanning (with 8-angle lateral and overhead viewpoint guidance), Guided Photo Object Capture for textured <span translate="no">USDZ</span> reconstruction, and Room scanning / RoomPlan layout measurements. Use steady lighting, move smoothly and avoid glass, mirrors or pitch-black surfaces.</p>
+    <p><span translate="no">AI Scan 3D</span> produces a CAD-ready mesh reference and approximate dimensions, not industrial STEP tolerances. Always verify critical manufacturing dimensions independently before fabrication.</p>
+
+    <h3>Exports and Scale</h3>
+    <p>As of v1.0.6, <span translate="no">STL</span> files are exported directly in <strong>millimetres</strong> for 3D-printing slicers, while <span translate="no">OBJ</span>, <span translate="no">PLY</span> and <span translate="no">USDZ</span> use metres. When an isolated object is detected on a LiDAR scan, you can preview and export either the object alone or the full scan in <span translate="no">OBJ</span>, <span translate="no">PLY</span>, <span translate="no">STL</span> and rotating <span translate="no">MP4</span> video (<span translate="no">USDZ</span> and AR Quick Look keep the full scene).</p>
+    <p><a href="../privacy/#en" hreflang="en">Privacy Policy</a></p>
   </section>
 
-  <section aria-labelledby="camera">
-    <h2 id="camera">Camera permission or scanning will not start</h2>
-    <p>Open the device’s Settings app, find AI Scan 3D and enable Camera. You can also review camera access under Privacy &amp; Security. Return to the app and try a new scan. Camera permission cannot add LiDAR capability to an unsupported device.</p>
-    <p>If scanning stops or a scan cannot be saved, read the displayed error and check available device storage. Keep the app active while capturing and saving. If the device is hot, let it cool before starting another capture.</p>
+  <section class="locale" id="es" lang="es" aria-labelledby="title-es">
+    <p class="language">Español</p>
+    <h2 id="title-es">Soporte · v1.0.6</h2>
+    <p class="updated">Última actualización: <time datetime="2026-12-28">28 de diciembre de 2026</time></p>
+    <p class="summary">Ayuda con escaneo LiDAR, captura guiada por fotos, mediciones RoomPlan, referencias CAD y exportación 3D. Escribe a <a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20soporte">bedr10_capacitacion@hotmail.com</a>.</p>
+    <p>Indica tu modelo de iPhone o iPad, versión de iOS/iPadOS, versión de <span translate="no">AI Scan 3D</span> (por ejemplo, 1.0.6) y una breve descripción. No es necesario adjuntar un escaneo para iniciar una consulta.</p>
+
+    <h3>Dispositivos compatibles</h3>
+    <p>Requiere iOS o iPadOS 17 o posterior. El escaneo en vivo con LiDAR, la captura guiada de objetos y RoomPlan requieren un iPhone Pro/Pro Max con LiDAR (iPhone 12 Pro en adelante) o un iPad Pro con LiDAR (11" 2.ª gen+, 12.9" 4.ª gen+ o 13" M4+). Los equipos sin LiDAR pueden abrir la biblioteca, inspeccionar modelos 3D (incluida la continuidad entre pantallas) y exportar escaneos existentes.</p>
+
+    <h3>Modos de captura y alcance de las medidas CAD</h3>
+    <p>La versión 1.0.6 incluye escaneo LiDAR de objetos (con guía de 8 ángulos laterales y vista superior), captura guiada por fotos para modelos <span translate="no">USDZ</span> con textura, y escaneo de habitaciones con RoomPlan. Usa iluminación uniforme, muévete despacio y evita espejos, vidrio transparente o superficies negras brillantes.</p>
+    <p><span translate="no">AI Scan 3D</span> genera referencias de malla para CAD y dimensiones aproximadas, no archivos STEP industriales ni tolerancias de fabricación. Verifica siempre las cotas críticas antes de fabricar.</p>
+
+    <h3>Exportación y unidades</h3>
+    <p>Desde la versión 1.0.6, los archivos <span translate="no">STL</span> se exportan en <strong>milímetros</strong> reales para laminadores de impresión 3D, mientras que <span translate="no">OBJ</span>, <span translate="no">PLY</span> y <span translate="no">USDZ</span> conservan metros. En capturas LiDAR donde se aísla el objeto, puedes alternar y exportar solo el objeto o el escaneo completo en <span translate="no">OBJ</span>, <span translate="no">PLY</span>, <span translate="no">STL</span> y video <span translate="no">MP4</span> giratorio (<span translate="no">USDZ</span> y AR Quick Look muestran la escena completa).</p>
+    <p><a href="../privacy/#es" hreflang="es">Política de privacidad</a></p>
   </section>
 
-  <section aria-labelledby="quality">
-    <h2 id="quality">Improve a scan</h2>
-    <p>Use steady lighting, move slowly and cover the object from several angles. Keep the target visible and follow the app’s distance guidance. Shiny, transparent or very dark surfaces and moving subjects can produce incomplete geometry. Object mode is suited to individual items; Room mode keeps more surrounding context.</p>
-    <p>AI Scan 3D creates a mesh reference. CAD dimensions are approximate axis-aligned bounds, not manufacturing tolerances. Confirm critical dimensions independently before fabrication. A CAD profile is a JSON analysis of the scan; it is not a STEP file or a precision reconstruction of an engineered part.</p>
+  <section class="locale" id="fr" lang="fr" aria-labelledby="title-fr">
+    <p class="language">Français</p>
+    <h2 id="title-fr">Assistance · v1.0.6</h2>
+    <p class="updated">Dernière mise à jour : <time datetime="2026-12-28">28 décembre 2026</time></p>
+    <p class="summary">Aide pour la capture LiDAR, la reconstruction photo guidée, RoomPlan, les références CAO et l’export 3D. Contact : <a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20assistance">bedr10_capacitacion@hotmail.com</a>.</p>
+    <p>Précisez votre modèle d’iPhone ou d’iPad, la version d’iOS/iPadOS et la version d’<span translate="no">AI Scan 3D</span> (ex. 1.0.6). La capture en direct requiert iOS/iPadOS 17+ et un iPhone Pro ou iPad Pro équipé d’un scanner LiDAR.</p>
+    <p>La version 1.0.6 propose le guidage multi-angles LiDAR, la capture photo guidée (<span translate="no">USDZ</span> texturé), la reconnaissance de pièces RoomPlan, ainsi que l’export <span translate="no">STL</span> directement en <strong>millimètres</strong> (<span translate="no">OBJ</span>, <span translate="no">PLY</span> et <span translate="no">USDZ</span> en mètres), avec choix entre objet isolé ou scan complet. Les profils <span translate="no">CAD JSON</span> fournissent des dimensions approximatives de référence : vérifiez toujours les cotes critiques avant fabrication.</p>
+    <p><a href="../privacy/#fr" hreflang="fr">Politique de confidentialité</a></p>
   </section>
 
-  <section aria-labelledby="export">
-    <h2 id="export">Export and share</h2>
-    <p>Open a saved scan to view it and choose an export format. Available outputs include OBJ, STL, PLY and a CAD profile in JSON. USDZ export is available when the scan was saved as USDZ; if it was saved in a fallback format, choose OBJ, STL or PLY. A generated model-preview video can also be shared when available.</p>
-    <p>Use the system share sheet to save a copy to Files or send it to a destination you choose. Exporting does not automatically upload the file. If another app cannot open an export, confirm that it supports the chosen format and units. STL does not preserve color, and imported appearance can differ between viewers.</p>
-    <p>If an export fails, keep the original scan, check available storage and try a supported alternate format. Contact support with the format and error message if the problem continues.</p>
+  <section class="locale" id="pt-BR" lang="pt-BR" aria-labelledby="title-pt-BR">
+    <p class="language">Português (Brasil)</p>
+    <h2 id="title-pt-BR">Suporte · v1.0.6</h2>
+    <p class="updated">Última atualização: <time datetime="2026-12-28">28 de dezembro de 2026</time></p>
+    <p class="summary">Ajuda com escaneamento LiDAR, captura guiada por fotos, RoomPlan, referências CAD e exportação 3D. E-mail: <a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20suporte">bedr10_capacitacion@hotmail.com</a>.</p>
+    <p>Informe o modelo do seu iPhone ou iPad, a versão do iOS/iPadOS e a versão do <span translate="no">AI Scan 3D</span> (ex.: 1.0.6). A captura ao vivo requer iOS/iPadOS 17+ e um iPhone Pro ou iPad Pro com sensor LiDAR.</p>
+    <p>A versão 1.0.6 traz guia de 8 ângulos no modo Objeto LiDAR, captura guiada por fotos (<span translate="no">USDZ</span> com textura), medição de ambientes com RoomPlan e exportação <span translate="no">STL</span> diretamente em <strong>milímetros</strong> (<span translate="no">OBJ</span>, <span translate="no">PLY</span> e <span translate="no">USDZ</span> em metros), permitindo exportar apenas o objeto isolado ou a cena completa. As medidas <span translate="no">CAD JSON</span> são referências aproximadas — confirme sempre medidas críticas antes da fabricação.</p>
+    <p><a href="../privacy/#pt-BR" hreflang="pt-BR">Política de privacidade</a></p>
   </section>
 
-  <section aria-labelledby="library">
-    <h2 id="library">Saved scans and reminders</h2>
-    <p>Your scan library is stored locally. Export important scans before deleting the app or changing devices. Deleting a scan in the app does not remove copies you already saved or shared elsewhere.</p>
-    <p>For reminders, check Daily Reminders in the app’s Settings and notification permission in the device’s Settings app. Reminders are optional and use local notifications.</p>
+  <section class="locale" id="ja" lang="ja" aria-labelledby="title-ja">
+    <p class="language">日本語</p>
+    <h2 id="title-ja">サポート · v1.0.6</h2>
+    <p class="updated">最終更新日：<time datetime="2026-12-28">2026年12月28日</time></p>
+    <p class="summary">LiDARスキャン、ガイド付き写真撮影、RoomPlan計測、CAD参照および3D書き出しに関するサポート：<a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20support">bedr10_capacitacion@hotmail.com</a></p>
+    <p>お問い合わせの際は、端末モデル、iOS / iPadOS バージョン、<span translate="no">AI Scan 3D</span> のバージョン（例：1.0.6）をお知らせください。ライブスキャンには iOS / iPadOS 17 以降および LiDAR 搭載の iPhone Pro / Pro Max または iPad Pro が必要です。</p>
+    <p>v1.0.6 では、8方向＋上面の視点ガイド付き LiDAR オブジェクトスキャン、テクスチャ付き <span translate="no">USDZ</span> 写真再構成、RoomPlan による部屋計測、および3Dプリント用スライサー向けの<strong>ミリメートル単位</strong> <span translate="no">STL</span> 書き出し（<span translate="no">OBJ</span>・<span translate="no">PLY</span>・<span translate="no">USDZ</span> はメートル単位、対象物のみ／全体の切り替え対応）をサポートしています。CAD寸法および <span translate="no">CAD JSON</span> は概算の参照値であり、製造前に重要寸法を別途ご確認ください。</p>
+    <p><a href="../privacy/#ja" hreflang="ja">プライバシーポリシー</a></p>
   </section>
 
-  <section aria-labelledby="privacy">
-    <h2 id="privacy">Privacy</h2>
-    <p>Scanning, CAD analysis and export preparation run on the device. AI Scan 3D does not upload scans to a remote AI service and has no app account or subscription. Read the <a href="../privacy/">privacy policy</a> for local storage, sharing, web hosting and optional support-email details.</p>
+  <section class="locale" id="zh-Hans" lang="zh-Hans" aria-labelledby="title-zh-Hans">
+    <p class="language">简体中文</p>
+    <h2 id="title-zh-Hans">技术支持 · v1.0.6</h2>
+    <p class="updated">最后更新：<time datetime="2026-12-28">2026年12月28日</time></p>
+    <p class="summary">LiDAR 扫描、引导式照片重建、RoomPlan 房间测量、CAD 参考与三维导出的使用帮助：<a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20support">bedr10_capacitacion@hotmail.com</a></p>
+    <p>来信请注明设备型号、iOS / iPadOS 版本及 <span translate="no">AI Scan 3D</span> 版本（如 1.0.6）。实时扫描需要 iOS / iPadOS 17 或更高版本以及配备 LiDAR 的 iPhone Pro / Pro Max 或 iPad Pro。</p>
+    <p>1.0.6 版本支持 8 角度加顶部视角引导的 LiDAR 物体扫描、带纹理的 <span translate="no">USDZ</span> 引导式照片重建、RoomPlan 房间尺寸识别，以及直接以<strong>毫米</strong>为单位导出的 <span translate="no">STL</span>（<span translate="no">OBJ</span>、<span translate="no">PLY</span>、<span translate="no">USDZ</span> 为米，可切换仅导出物体或完整扫描）。CAD 尺寸与 <span translate="no">CAD JSON</span> 属于近似网格参考而非工业 STEP 公差，加工制造前请独立核实关键尺寸。</p>
+    <p><a href="../privacy/#zh-Hans" hreflang="zh-Hans">隐私政策</a></p>
   </section>
+
   <footer>
-    <p>AI Scan 3D · Alejandro Hernandez Mitre / NEXTECH.IA</p>
+    <p><span translate="no">AI Scan 3D</span> · v1.0.6 · Alejandro Hernandez Mitre / <span translate="no">NEXTECH.IA</span></p>
     <p><a href="mailto:bedr10_capacitacion@hotmail.com?subject=AI%20Scan%203D%20support">bedr10_capacitacion@hotmail.com</a></p>
-    <p><a href="../privacy/">AI Scan 3D privacy policy</a> · <a href="https://mitre88.github.io/app-support-pages/">All app support pages</a></p>
+    <p><a href="../privacy/">AI Scan 3D Privacy Policy</a> · <a href="https://voxelscan-landing.vercel.app/">Product Guide</a> · <a href="https://mitre88.github.io/app-support-pages/">All app support pages</a></p>
   </footer>
 </main>
 </body>
